@@ -143,6 +143,7 @@ export default function Stage() {
   );
 
   const puyoCount = puyoBoard.flat().filter((p) => p !== null).length;
+  const fallingPuyoCount = fallingPuyos.filter((p) => p.falling).length;
 
   return (
     <div className="flex flex-row gap-4 justify-center">
@@ -164,7 +165,7 @@ export default function Stage() {
           <div>FPS: {fps}</div>
           <div>Game State: {gameState}</div>
           <div>Puyo Count: {puyoCount}</div>
-          <div>Falling Puyos: {fallingPuyos.length}</div>
+          <div>Falling Puyos: {fallingPuyoCount}</div>
         </div>
       </div>
     </div>
