@@ -1,5 +1,5 @@
-<p align="center"><img src="docs/assets/banner.png" alt="book-puyopuyo-programming: Learn Puyo Puyo game programming step by step with React, TypeScript and Vite" width="880"></p>
-<p align="center"><strong>Learn Puyo Puyo game programming step by step with React, TypeScript and Vite</strong></p>
+<p align="center"><img src="docs/assets/banner.png" alt="book-puyopuyo-programming: Puyo Puyo Programming book examples rebuilt with React, TypeScript and Vite" width="880"></p>
+<p align="center"><strong>Puyo Puyo Programming book examples rebuilt with React, TypeScript and Vite</strong></p>
 <p align="center"><a href="https://github.com/conao3/book-puyopuyo-programming/actions/workflows/ci.yml"><img src="https://github.com/conao3/book-puyopuyo-programming/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI"></a> <a href="LICENSE_APACHE_2_0"><img src="https://img.shields.io/github/license/conao3/book-puyopuyo-programming" alt="License"></a> <a href="https://github.com/conao3/book-puyopuyo-programming/stargazers"><img src="https://img.shields.io/github/stars/conao3/book-puyopuyo-programming?style=flat" alt="GitHub stars"></a></p>
 <p align="center"><a href="#getting-started">Getting Started</a> | <a href="#project-structure">Project Structure</a> | <a href="#license">License</a></p>
 <h1>book-puyopuyo-programming</h1>
