@@ -1,67 +1,41 @@
 <p align="center"><img src="docs/assets/banner.png" alt="book-puyopuyo-programming: Puyo Puyo Programming book examples rebuilt with React, TypeScript and Vite" width="880"></p>
 <p align="center"><strong>Puyo Puyo Programming book examples rebuilt with React, TypeScript and Vite</strong></p>
 <p align="center"><a href="https://github.com/conao3/book-puyopuyo-programming/actions/workflows/ci.yml"><img src="https://github.com/conao3/book-puyopuyo-programming/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI"></a> <a href="LICENSE_APACHE_2_0"><img src="https://img.shields.io/github/license/conao3/book-puyopuyo-programming" alt="License"></a> <a href="https://github.com/conao3/book-puyopuyo-programming/stargazers"><img src="https://img.shields.io/github/stars/conao3/book-puyopuyo-programming?style=flat" alt="GitHub stars"></a></p>
-<p align="center"><a href="#getting-started">Getting Started</a> | <a href="#project-structure">Project Structure</a> | <a href="#license">License</a></p>
-<h1>book-puyopuyo-programming</h1>
+<p align="center"><a href="#quick-start">Quick Start</a> | <a href="#stages">Stages</a> | <a href="#tech-stack">Tech Stack</a> | <a href="#license">License</a></p>
 
-A modern reimplementation of the Puyo Puyo Programming book examples using React, TypeScript, and Vite.
+Following the Puyo Puyo Programming book exercises in a modern typed React environment requires organizing each stage cleanly with routing and reproducible tooling. `book-puyopuyo-programming` reimplements the book's progressive stages (`stage01` through `stage05`) using React 19, TypeScript, Vite 8, React Router 7, Tailwind CSS 4, and Biome.
 
-## About
+## Quick Start
 
-This project recreates the game development tutorials from the "Puyo Puyo Programming" educational materials, rebuilt with a contemporary web development stack. The original book teaches programming concepts through building a Puyo Puyo puzzle game, and this repository provides the same learning experience using modern tools and best practices.
+Requires Node.js >=26 and `pnpm`. Dependencies are managed with `pnpm`, and the dev server runs via `make` or `pnpm exec vite`:
+
+```bash
+git clone https://github.com/conao3/book-puyopuyo-programming.git
+cd book-puyopuyo-programming
+pnpm install
+make dev
+```
+
+You can also invoke Vite directly:
+
+```bash
+pnpm exec vite
+```
+
+## Stages
+
+Open the local Vite URL in your browser and switch between stages via React Router:
+
+- `stage01` through `stage05`: incremental Puyo Puyo Programming book stages implemented as isolated routes so you can inspect and run each step side by side.
 
 ## Tech Stack
 
-- React 19
-- TypeScript
-- Vite
-- React Router
-- Biome (linting and formatting)
-
-## Prerequisites
-
-- Node.js 26 or higher
-- pnpm 12.9.0 or higher
-
-## Getting Started
-
-Install dependencies:
-
-```bash
-pnpm install
-```
-
-Start the development server:
-
-```bash
-pnpm dev
-```
-
-Open the URL that Vite prints. The screenshots below show the built-in sample board of this project ([`src/pages/stage05/config.ts`](src/pages/stage05/config.ts)). The images in them are SEGA game assets, under the terms in [`LICENSE_SEGA.txt`](LICENSE_SEGA.txt).
-
-`/stage04` draws the board:
-
-<img src="images/stage04.png" alt="stage04: a 6 by 12 board with puyos of five colors, some of them floating" width="240">
-
-`/stage05` lets the floating puyos fall, and shows the frame, FPS and game state next to the board:
-
-<img src="images/stage05.png" alt="stage05: the puyos stacked at the bottom of the board, next to a panel with the game state idle" width="448">
-
-## Project Structure
-
-```
-src/           - Modern React implementation
-ref/           - Reference code from the original Monaca-based book (stages 01-15)
-```
+- **UI and routing**: React 19, TypeScript, and React Router 7.
+- **Styling and bundling**: Tailwind CSS 4 and Vite 8.
+- **Formatting and linting**: Biome.
+- **Runtime**: Node.js >=26 with `pnpm`.
 
 ## License
 
-This repository contains code under multiple licenses:
-
-**Reference Directory (`ref/`)**
-
-Licensed under the "Puyo Puyo Programming" Terms of Use (`LICENSE_SEGA`). This directory contains code from the original Monaca-based materials. While each stage includes an MIT license file, all content is distributed under the SEGA terms.
-
-**Source Code (`src/` and other files)**
-
-Dual-licensed under Apache-2.0 (`LICENSE_APACHE_2_0`) and the "Puyo Puyo Programming" Terms of Use (`LICENSE_SEGA`). Original code written for this reimplementation is available under Apache-2.0, while game assets in the `public/img_sega` and `www` directories, and in the screenshots in `images/`, remain under the SEGA terms.
+Source code is licensed under the [Apache License 2.0](LICENSE_APACHE_2_0).
+Puyo Puyo Programming assets and materials are subject to the [SEGA Puyo Puyo Programming Terms of Use](LICENSE_SEGA.txt).
